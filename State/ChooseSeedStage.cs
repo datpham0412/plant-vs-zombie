@@ -11,7 +11,7 @@ namespace CustomProgram.State {
         private Map _map;
         private InventoryPanel _inventoryPanel;
         private SeedChosenPanel _seedChosenPanel;
-        private ButtonDeselected _deselectedButton;
+        private ButtonRejected _deselectedButton;
         private ButtonSelected _selectedButton;
         private ButtonX _buttonX;
         private ButtonY _buttonY;
@@ -31,7 +31,7 @@ namespace CustomProgram.State {
             _chosenCards = new ChosenCards();
             _buttonX = new ButtonX();
             _buttonY = new ButtonY();
-            _deselectedButton = new ButtonDeselected();
+            _deselectedButton = new ButtonRejected();
             _selectedButton = new ButtonSelected();
             _music = SplashKit.LoadMusic("ChooseSeed", "ChooseSeed.mp3");
             _buttons = new List<Button>();

@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "/Users/phamnguyengiabao/Documents/COS 20007/Custom Program/Custom_Program.csproj": {}
+    "/Users/datpham0412/Documents/Projects/Plants-vs-Zombies-2/Custom_Program.csproj": {}
   },
   "projects": {
-    "/Users/phamnguyengiabao/Documents/COS 20007/Custom Program/Custom_Program.csproj": {
+    "/Users/datpham0412/Documents/Projects/Plants-vs-Zombies-2/Custom_Program.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/phamnguyengiabao/Documents/COS 20007/Custom Program/Custom_Program.csproj",
+        "projectUniqueName": "/Users/datpham0412/Documents/Projects/Plants-vs-Zombies-2/Custom_Program.csproj",
         "projectName": "Custom_Program",
-        "projectPath": "/Users/phamnguyengiabao/Documents/COS 20007/Custom Program/Custom_Program.csproj",
-        "packagesPath": "/Users/phamnguyengiabao/.nuget/packages/",
-        "outputPath": "/Users/phamnguyengiabao/Documents/COS 20007/Custom Program/obj/",
+        "projectPath": "/Users/datpham0412/Documents/Projects/Plants-vs-Zombies-2/Custom_Program.csproj",
+        "packagesPath": "/Users/datpham0412/.nuget/packages/",
+        "outputPath": "/Users/datpham0412/Documents/Projects/Plants-vs-Zombies-2/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "/Users/phamnguyengiabao/.nuget/NuGet/NuGet.Config"
+          "/Users/datpham0412/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net9.0"
@@ -59,7 +59,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.304/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.305/PortableRuntimeIdentifierGraph.json"
         }
       }
     }
